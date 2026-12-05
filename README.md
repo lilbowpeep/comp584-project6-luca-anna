@@ -2,7 +2,7 @@
 
 All 13 learnyounode lessons with one file per lesson
 
-![Completed lessons](screenshots/completed.png)
+![Completed lessons](completed.png)
 
 Run a lesson with `learnyounode verify hello-world.js`
 
